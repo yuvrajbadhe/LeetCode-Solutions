@@ -179,6 +179,7 @@
 | [0078-subsets](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0137-single-number-ii](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0137-single-number-ii/) | Medium |
+| [0191-number-of-1-bits](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0389-find-the-difference](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
@@ -252,6 +253,7 @@
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0169-majority-element](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
+| [0191-number-of-1-bits](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0191-number-of-1-bits/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
