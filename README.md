@@ -17,6 +17,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0492-construct-the-rectangle](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0492-construct-the-rectangle/) | Easy |
 | [0507-perfect-number](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0507-perfect-number/) | Easy |
+| [0908-smallest-range-i](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0908-smallest-range-i/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1390-four-divisors](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1390-four-divisors/) | Medium |
@@ -85,6 +86,7 @@
 | [0875-koko-eating-bananas](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0881-boats-to-save-people](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0881-boats-to-save-people/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0905-sort-array-by-parity/) | Easy |
+| [0908-smallest-range-i](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0908-smallest-range-i/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0948-bag-of-tokens](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0948-bag-of-tokens/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1288-remove-covered-intervals/) | Medium |
