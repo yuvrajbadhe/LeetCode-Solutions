@@ -170,6 +170,7 @@
 | [0520-detect-capital](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0520-detect-capital/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1773-count-items-matching-a-rule/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
