@@ -89,6 +89,7 @@
 | [0908-smallest-range-i](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0908-smallest-range-i/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0948-bag-of-tokens](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0948-bag-of-tokens/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1390-four-divisors](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1390-four-divisors/) | Medium |
 | [1470-shuffle-the-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1470-shuffle-the-array/) | Easy |
@@ -153,6 +154,7 @@
 | [0905-sort-array-by-parity](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0948-bag-of-tokens](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0948-bag-of-tokens/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
@@ -263,6 +265,7 @@
 | [0905-sort-array-by-parity](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0948-bag-of-tokens](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0948-bag-of-tokens/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1608-special-array-with-x-elements-greater-than-or-equal-x/) | Easy |
