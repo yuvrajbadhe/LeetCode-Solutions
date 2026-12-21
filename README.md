@@ -11,6 +11,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0189-rotate-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0263-ugly-number](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0263-ugly-number/) | Easy |
+| [0292-nim-game](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0390-elimination-game](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0390-elimination-game/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
@@ -379,4 +380,24 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+## Nim Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+## Impartial Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
 <!---LeetCode Topics End-->
