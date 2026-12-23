@@ -98,6 +98,7 @@
 | [1200-minimum-absolute-difference](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1390-four-divisors](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1390-four-divisors/) | Medium |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1470-shuffle-the-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
@@ -256,6 +257,7 @@
 | [0383-ransom-note](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0383-ransom-note/) | Easy |
 | [0389-find-the-difference](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
 ## Sorting
@@ -286,6 +288,7 @@
 | [1051-height-checker](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1051-height-checker/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1288-remove-covered-intervals/) | Medium |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1608-special-array-with-x-elements-greater-than-or-equal-x/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
