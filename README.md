@@ -20,6 +20,7 @@
 | [0507-perfect-number](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0507-perfect-number/) | Easy |
 | [0908-smallest-range-i](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0908-smallest-range-i/) | Easy |
 | [1232-check-if-it-is-a-straight-line](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1390-four-divisors](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1390-four-divisors/) | Medium |
@@ -98,6 +99,7 @@
 | [1051-height-checker](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1051-height-checker/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1232-check-if-it-is-a-straight-line](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1390-four-divisors](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1390-four-divisors/) | Medium |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
@@ -239,6 +241,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0832-flipping-an-image](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0832-flipping-an-image/) | Easy |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2028-find-missing-observations](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2028-find-missing-observations/) | Medium |
