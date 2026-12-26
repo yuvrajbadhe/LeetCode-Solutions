@@ -97,6 +97,7 @@
 | [0948-bag-of-tokens](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0948-bag-of-tokens/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1051-height-checker](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1051-height-checker/) | Easy |
+| [1122-relative-sort-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1232-check-if-it-is-a-straight-line](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
@@ -262,6 +263,7 @@
 | [0383-ransom-note](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0383-ransom-note/) | Easy |
 | [0389-find-the-difference](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
+| [1122-relative-sort-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
@@ -291,6 +293,7 @@
 | [0948-bag-of-tokens](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0948-bag-of-tokens/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1051-height-checker](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1051-height-checker/) | Easy |
+| [1122-relative-sort-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
@@ -319,11 +322,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
+| [1122-relative-sort-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [1051-height-checker](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1051-height-checker/) | Easy |
+| [1122-relative-sort-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -369,6 +374,7 @@
 | ------- | ------- |
 | [0274-h-index](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0274-h-index/) | Medium |
 | [1051-height-checker](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1051-height-checker/) | Easy |
+| [1122-relative-sort-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 ## Timsort
 | Problem Name | Difficulty |
 | ------- | ------- |
