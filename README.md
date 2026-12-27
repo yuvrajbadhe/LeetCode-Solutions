@@ -120,6 +120,7 @@
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3904-smallest-stable-index-ii/) | Medium |
@@ -250,6 +251,7 @@
 | [2028-find-missing-observations](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2028-find-missing-observations/) | Medium |
 | [2169-count-operations-to-obtain-zero](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [3360-stone-removal-game](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3360-stone-removal-game/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Hash Table
@@ -270,6 +272,7 @@
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -304,6 +307,7 @@
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1608-special-array-with-x-elements-greater-than-or-equal-x/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
