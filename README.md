@@ -33,6 +33,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3870-count-commas-in-range](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3870-count-commas-in-range/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
+| [3894-traffic-signal-color](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -192,6 +193,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
@@ -248,6 +250,7 @@
 | [2028-find-missing-observations](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2028-find-missing-observations/) | Medium |
 | [2169-count-operations-to-obtain-zero](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [3360-stone-removal-game](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3360-stone-removal-game/) | Easy |
+| [3894-traffic-signal-color](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
