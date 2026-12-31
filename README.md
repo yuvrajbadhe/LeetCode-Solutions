@@ -438,4 +438,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1232-check-if-it-is-a-straight-line](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
