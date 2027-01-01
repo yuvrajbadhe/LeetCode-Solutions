@@ -86,6 +86,7 @@
 | [0506-relative-ranks](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0506-relative-ranks/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0611-valid-triangle-number](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0611-valid-triangle-number/) | Medium |
 | [0704-binary-search](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [0733-flood-fill](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0733-flood-fill/) | Easy |
@@ -193,6 +194,7 @@
 | [0389-find-the-difference](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0520-detect-capital](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0520-detect-capital/) | Easy |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -274,6 +276,7 @@
 | [0383-ransom-note](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0383-ransom-note/) | Easy |
 | [0389-find-the-difference](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [1122-relative-sort-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/yuvrajbadhe/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
